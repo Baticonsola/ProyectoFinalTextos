@@ -1,8 +1,6 @@
-# ProyectoFinalTextos
-Proyecto Final de la Materia de Analisis y procesamiento de textos
 # 📰 Detector Automático de Noticias Falsas en Español
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Baticonsola/ProyectoFinalTextos/blob/main/ProyectoFinalTextos.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/14wWwiSwiu-v60SivoCo78cilPdl55q3C?usp=sharing)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.4%2B-orange.svg)
 ![HuggingFace](https://img.shields.io/badge/Transformers-BETO-yellow.svg)
