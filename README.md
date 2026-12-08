@@ -7,7 +7,7 @@
 ![UNAM](https://img.shields.io/badge/FI--UNAM-Procesamiento%20de%20Textos-navy.svg)
 
 Proyecto final para la asignatura **Análisis y Procesamiento Inteligente de Textos** (Facultad de Ingeniería, UNAM).  
-Este repositorio contiene el pipeline reproducible para la clasificación automática de noticias verdaderas y falsas (*fake news*) en español, comparando representaciones léxicas clásicas, ingeniería de rasgos estilométricos (estudio de ablación) y ajuste fino (*fine-tuning*) de un modelo *Transformer* monolingüe (**BETO**).
+Este repositorio contiene el pipeline de nuestro proyecto el cual clasifica de f orma automática de noticias verdaderas y falsas (*fake news*) en español, comparando representaciones léxicas clásicas, ingeniería de rasgos estilométricos  y ajuste fino  de un modelo *Transformer* monolingüe (**BETO**).
 
 ---
 
