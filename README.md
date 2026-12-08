@@ -1,6 +1,6 @@
 # 📰 Detección Automática de Noticias Falsas en Español
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/14wWwiSwiu-v60SivoCo78cilPdl55q3C?usp=sharing)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1EtcLOg8HfdVU0iuTHT7x5N4IYbdAFt5w?usp=sharing)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.4%2B-orange.svg)
 ![HuggingFace](https://img.shields.io/badge/Transformers-BETO-yellow.svg)
@@ -37,10 +37,10 @@ Todos los experimentos se evaluaron sobre el **Spanish Fake News Corpus** ($N = 
 | **Exp. 3:** BETO Afinado (`bert-base-spanish-wwm-uncased`) | 0.7287 | 0.7319 | 0.7287 | 0.7437 | 0.7119 | **0.7278** | GPU T4 (131.80 s) |
 
 ### 💡 Hallazgos principales
-* **Mejor balance rendimiento-costo:** Tanto la **Regresión Logística** como el **SVM Lineal con TF-IDF (1-gramas y 2-gramas)** alcanzaron el mayor $\text{F1-macro}$ (`0.7818`), entrenando ~247 veces más rápido que BETO sin requerir GPU.
+* **Mejor balance rendimiento-costo:** Tanto la **Regresión Logística** como el **SVM Lineal con TF-IDF (1-gramas y 2-gramas)** alcanzaron el mayor $\text{F1-macro}$ (`0.7818`), superando por `9.09` puntos al *baseline* (`0.6909`) y entrenando ~254 veces más rápido que BETO sin requerir GPU.
 * **Ablación estilométrica:** Aunque los rasgos tipográficos por sí solos logran `0.6755` de $\text{F1-macro}$ (las notas falsas son más cortas y usan casi $4\times$ más signos de exclamación), su señal es redundante frente a los $n$-gramas de TF-IDF y no mejora los modelos lineales al concatenarse.
 * **Desplazamiento temporal del corpus:** Al desglosar el conjunto de prueba según la entrega del corpus, la Regresión Logística alcanza $\text{F1-macro} = 0.8499$ en la versión original de 2018 ($n = 100$), pero desciende a $0.7044$ en la ampliación 2020–2021 ($n = 88$, dominada por noticias de COVID-19).
-* **Comportamiento de BETO:** Alcanzó `0.8073` de $\text{F1-macro}$ en validación en la época 3 (`Val Loss: 0.4579 → 0.4285 → 0.4546`), mostrando ligero sobreajuste en prueba (`0.7549`) debido al tamaño moderado del corpus ($873$ notas de entrenamiento) y al truncamiento a $256$ tokens.
+* **Comportamiento de BETO:** Alcanzó un pico de `0.8123` de $\text{F1-macro}$ en validación en la época 2 (`0.8115` en la época 3; `Val Loss: 0.4966 → 0.4529 → 0.4842`), mostrando sobreajuste al pasar al conjunto de prueba (`0.7278`) debido al tamaño moderado del corpus ($873$ notas de entrenamiento) y al truncamiento a $256$ tokens.
 
 ---
 
