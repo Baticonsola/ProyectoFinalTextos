@@ -15,7 +15,7 @@ Este repositorio contiene el código reproducible para la clasificación automá
 
 * **Ángel Rubén Sánchez Lavárez**
 * **Oscar Mario Hernández Hernández**
-* **Gabriela Velasco Suárez**
+* **Gabriela Suárez Velasco**
 
 **Profesor:** M. en C. Octavio Augusto Sánchez Velázquez  
 **Institución:** Facultad de Ingeniería, Universidad Nacional Autónoma de México (UNAM)
