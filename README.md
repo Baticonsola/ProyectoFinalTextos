@@ -28,13 +28,13 @@ Todos los experimentos se evaluaron sobre el **Spanish Fake News Corpus** ($N = 
 
 | Modelo / Configuración | Accuracy | Prec. Macro | Rec. Macro | F1 Real (0) | F1 Fake (1) | **F1-Macro** | Entorno |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Exp. 1:** Multinomial NB (BoW) | 0.7021 | 0.7036 | 0.7021 | 0.7143 | 0.6889 | **0.7016** | CPU (0.016 s) |
-| **Exp. 2a:** Regresión Logística (Solo TF-IDF) | **0.7819** | 0.7827 | **0.7819** | **0.7760** | 0.7876 | **0.7818** | CPU (0.619 s) |
-| **Exp. 2b:** Regresión Logística (TF-IDF + Estilom.) | 0.7553 | 0.7554 | 0.7553 | 0.7527 | 0.7579 | **0.7553** | CPU (1.293 s) |
-| **Exp. 2c:** SVM Lineal (TF-IDF + Estilom.) | **0.7819** | **0.7845** | **0.7819** | 0.7709 | **0.7919** | **0.7814** | CPU (3.623 s) |
+| **Exp. 1:** Multinomial NB (BoW) | 0.6915 | 0.6929 | 0.6915 | 0.7041 | 0.6778 | **0.6909** | CPU (0.015 s) |
+| **Exp. 2a:** Regresión Logística (Solo TF-IDF) | **0.7819** | 0.7827 | **0.7819** | **0.7760** | 0.7876 | **0.7818** | CPU (0.519 s) |
+| **Exp. 2b:** Regresión Logística (TF-IDF + Estilom.) | 0.7500 | 0.7500 | 0.7500 | 0.7487 | 0.7513 | **0.7500** | CPU (1.100 s) |
+| **Exp. 2c:** SVM Lineal (TF-IDF + Estilom.) | **0.7819** | **0.7845** | **0.7819** | 0.7709 | **0.7919** | **0.7814** | CPU (1.828 s) |
 | **Exp. 2d:** SVM Lineal (Solo TF-IDF) | **0.7819** | 0.7827 | **0.7819** | **0.7760** | 0.7876 | **0.7818** | CPU |
 | **Exp. 2e:** Regresión Logística (Solo Estilometría) | — | — | — | — | — | **0.6755** | CPU |
-| **Exp. 3:** BETO Afinado (`bert-base-spanish-wwm-uncased`) | 0.7553 | 0.7572 | 0.7553 | 0.7653 | 0.7444 | **0.7549** | GPU T4 (152.96 s) |
+| **Exp. 3:** BETO Afinado (`bert-base-spanish-wwm-uncased`) | 0.7287 | 0.7319 | 0.7287 | 0.7437 | 0.7119 | **0.7278** | GPU T4 (131.80 s) |
 
 ### 💡 Hallazgos principales
 * **Mejor balance rendimiento-costo:** Tanto la **Regresión Logística** como el **SVM Lineal con TF-IDF (1-gramas y 2-gramas)** alcanzaron el mayor $\text{F1-macro}$ (`0.7818`), entrenando ~247 veces más rápido que BETO sin requerir GPU.
